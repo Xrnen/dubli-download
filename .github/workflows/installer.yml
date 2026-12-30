@@ -1,0 +1,17 @@
+name: installer
+on:
+  push:
+    branches: [installer]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat part.* > DubliSetup.exe
+          sha256sum -c DubliSetup.sha256
+          gh release create v0.4.3 DubliSetup.exe --repo Xrnen/dubli-download --target main --title "Dubli 0.4.3" --notes-file notes.md --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
