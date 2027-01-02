@@ -1,0 +1,17 @@
+﻿{
+    "zip":  "update-115.zip",
+    "size":  65956901,
+    "sha256":  "05783dd12856d65dda1101090a5d3e44b1e1bfec083ff43643b9e7f91abf2ad7",
+    "parts":  [
+                  {
+                      "file":  "update-115.zip.000",
+                      "size":  47185920,
+                      "sha256":  "063b881299b280c8e71cb590722468224f790c3f2d560c361b973ecc6c47112c"
+                  },
+                  {
+                      "file":  "update-115.zip.001",
+                      "size":  18770981,
+                      "sha256":  "825a794a7a855c18f9507896d2f4a1a0469be4d0ca81b23a1659f9406354485f"
+                  }
+              ]
+}
